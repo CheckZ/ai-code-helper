@@ -12,7 +12,7 @@ import org.springframework.context.annotation.Configuration;
 /**
  * @ClassName AiCodeHelperServiceFactory
  * @Description TODO
- * @Author zhaofengwang
+ * @Author CheckZ
  * @Date 2025/12/3 1:55
  **/
 //当使用@AiService注解时不可以使用工厂模式

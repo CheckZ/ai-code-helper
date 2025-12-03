@@ -3,7 +3,7 @@ package com.checkz.aicodehelper.ai.tools;
 /**
  * @ClassName InterviewQuestionTool
  * @Description TODO
- * @Author zhaofengwang
+ * @Author CheckZ
  * @Date 2025/12/3 6:34
  **/
 

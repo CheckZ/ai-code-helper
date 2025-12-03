@@ -19,7 +19,7 @@ import java.util.List;
 /**
  * @ClassName RagConfig
  * @Description TODO
- * @Author zhaofengwang
+ * @Author CheckZ
  * @Date 2025/12/3 3:06
  **/
 @Configuration
